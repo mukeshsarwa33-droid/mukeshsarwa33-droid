@@ -1,5 +1,10 @@
 # Hi, I'm Mukesh Sarwa 👋
 
+### Now building
+
+- **[ReelRead](https://reelread.tech/?utm_source=github&utm_medium=profile)**: video-to-skill. Paste a YouTube video, get a reusable Claude skill that captures how the speaker thinks, not a summary.
+- **[free-claude-skills](https://github.com/mukeshsarwa33-droid/free-claude-skills)**: free, credited Claude skills made from great talks (Karpathy, Hickey, Munger, Barry Zhang). Stars welcome.
+
 **AI Engineer · Full-Stack Developer · Video-AI & Automation Builder**
 
 > Building production AI systems, full-stack web apps, and automated video-to-knowledge pipelines that turn raw media into structured, reusable intelligence.
@@ -39,4 +44,4 @@
 - **Full-time / Contract:** AI Engineer, Full-Stack Developer
 - **Freelance & Consulting:** Custom LLM Automation & Video-AI Pipelines
 
-**Connect:** [LinkedIn](https://www.linkedin.com/in/mukesh-sarwa-7750ab1a1/) · [GitHub](https://github.com/mukeshsarwa33-droid)
+**Connect:** [LinkedIn](https://www.linkedin.com/in/mukesh-sarwa-7750ab1a1/) · [GitHub]**Connect:** [LinkedIn](https://www.linkedin.com/in/mukeshsarwa/) · [GitHub](https://github.com/mukeshsarwa33-droid) · [ReelRead](https://reelread.tech/?utm_source=github&utm_medium=profile)
